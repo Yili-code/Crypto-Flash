@@ -1,81 +1,5 @@
 {
   "days": {
-    "2026-10-29": {
-      "duplicates_blocked": 60372,
-      "gemini_failures": 5,
-      "keyword_filter_passed": 290,
-      "latency_ms": {
-        "p50": 5114,
-        "p95": 62062,
-        "sample_count": 51
-      },
-      "latency_samples_ms": [
-        194910,
-        12356,
-        18944,
-        2666,
-        6149,
-        1931,
-        1917,
-        1852,
-        2034,
-        2369,
-        2427,
-        3217,
-        3264,
-        2146,
-        1960,
-        2342,
-        2150,
-        2288,
-        2200,
-        3630,
-        2275,
-        2114,
-        2587,
-        3049,
-        2530,
-        7170,
-        4701,
-        2308,
-        5387,
-        8725,
-        17635,
-        20129,
-        23493,
-        27730,
-        33614,
-        40927,
-        50554,
-        57000,
-        65403,
-        66939,
-        58720,
-        2392,
-        5382,
-        5114,
-        6565,
-        6652,
-        7215,
-        5486,
-        5923,
-        2162,
-        7703
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 5,
-          "HIGH": 46,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 51
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 21,
-      "received_events": 62113,
-      "telegram_delivery_failures": 0
-    },
     "2026-10-30": {
       "duplicates_blocked": 63845,
       "gemini_failures": 12,
@@ -1189,6 +1113,43 @@
       "queue_dropped_total": 0,
       "queue_high_water_mark": 15,
       "received_events": 20149,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-03": {
+      "duplicates_blocked": 20324,
+      "gemini_failures": 7,
+      "keyword_filter_passed": 93,
+      "latency_ms": {
+        "p50": 6536,
+        "p95": 68188,
+        "sample_count": 12
+      },
+      "latency_samples_ms": [
+        7617,
+        11305,
+        14776,
+        81326,
+        2007,
+        2174,
+        57439,
+        7619,
+        4731,
+        2148,
+        5455,
+        2645
+      ],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 1,
+          "HIGH": 11,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 12
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 20,
+      "received_events": 20976,
       "telegram_delivery_failures": 0
     }
   },
