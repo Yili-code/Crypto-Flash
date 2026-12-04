@@ -1,69 +1,5 @@
 {
   "days": {
-    "2026-10-30": {
-      "duplicates_blocked": 63845,
-      "gemini_failures": 12,
-      "keyword_filter_passed": 317,
-      "latency_ms": {
-        "p50": 2269,
-        "p95": 149357,
-        "sample_count": 39
-      },
-      "latency_samples_ms": [
-        2816,
-        37414,
-        2269,
-        2061,
-        2070,
-        1946,
-        1989,
-        2430,
-        1892,
-        2039,
-        2022,
-        3316,
-        2894,
-        1776,
-        2124,
-        1879,
-        2562,
-        1847,
-        2266,
-        1748,
-        2379,
-        1971,
-        2216,
-        2061,
-        19074,
-        2335,
-        6472,
-        9963,
-        9090,
-        18890,
-        2076,
-        1963,
-        2452,
-        1920,
-        8968,
-        137769,
-        140890,
-        225558,
-        228708
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 10,
-          "HIGH": 29,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 39
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 7,
-      "received_events": 65541,
-      "telegram_delivery_failures": 0
-    },
     "2026-10-31": {
       "duplicates_blocked": 67916,
       "gemini_failures": 3,
@@ -1150,6 +1086,48 @@
       "queue_dropped_total": 0,
       "queue_high_water_mark": 20,
       "received_events": 20976,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-04": {
+      "duplicates_blocked": 20732,
+      "gemini_failures": 28,
+      "keyword_filter_passed": 122,
+      "latency_ms": {
+        "p50": 9949,
+        "p95": 107433,
+        "sample_count": 17
+      },
+      "latency_samples_ms": [
+        79275,
+        85850,
+        9949,
+        101207,
+        5745,
+        52921,
+        1932,
+        132338,
+        1897,
+        5812,
+        2093,
+        8293,
+        3746,
+        59202,
+        60575,
+        78505,
+        2145
+      ],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 1,
+          "HIGH": 16,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 17
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 14,
+      "received_events": 21384,
       "telegram_delivery_failures": 0
     }
   },
