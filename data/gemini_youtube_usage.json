@@ -1,1 +1,1 @@
-{"day": "2026-12-05", "used": 5, "config": "916340a2626d86865ccd45111be6a467ed3027fd896d3c7da6267929a997bd1f", "failures": 1, "retry_at": 1796473320.5719042, "last_error": "rate_limit", "blocked": false, "rejected": []}
+{"day": "2026-12-06", "used": 1, "config": "916340a2626d86865ccd45111be6a467ed3027fd896d3c7da6267929a997bd1f", "failures": 2, "retry_at": 1796503574.7137518, "last_error": "rate_limit", "blocked": false, "rejected": []}
