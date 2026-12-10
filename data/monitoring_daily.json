@@ -1,37 +1,5 @@
 {
   "days": {
-    "2026-11-06": {
-      "duplicates_blocked": 62891,
-      "gemini_failures": 34,
-      "keyword_filter_passed": 306,
-      "latency_ms": {
-        "p50": 2750,
-        "p95": 30747,
-        "sample_count": 7
-      },
-      "latency_samples_ms": [
-        2916,
-        2339,
-        3990,
-        2375,
-        2750,
-        42214,
-        2504
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 0,
-          "HIGH": 7,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 7
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 5,
-      "received_events": 64295,
-      "telegram_delivery_failures": 0
-    },
     "2026-11-07": {
       "duplicates_blocked": 66948,
       "gemini_failures": 0,
@@ -1100,13 +1068,13 @@
       "telegram_delivery_failures": 0
     },
     "2026-12-10": {
-      "duplicates_blocked": 19140,
-      "gemini_failures": 14,
-      "keyword_filter_passed": 147,
+      "duplicates_blocked": 28805,
+      "gemini_failures": 39,
+      "keyword_filter_passed": 274,
       "latency_ms": {
-        "p50": 2403,
-        "p95": 675885,
-        "sample_count": 23
+        "p50": 10814,
+        "p95": 422559,
+        "sample_count": 72
       },
       "latency_samples_ms": [
         28875,
@@ -1131,20 +1099,98 @@
         2403,
         2127,
         2142,
-        2075
+        2075,
+        26935,
+        2084,
+        7381,
+        17009,
+        85370,
+        106256,
+        116886,
+        127190,
+        132655,
+        141127,
+        188040,
+        196570,
+        226606,
+        230798,
+        237182,
+        15072,
+        127222,
+        393132,
+        400928,
+        406983,
+        411769,
+        416366,
+        420095,
+        425570,
+        1905,
+        68393,
+        1992,
+        6646,
+        5594,
+        9184,
+        7740,
+        2367,
+        2260,
+        3738,
+        151303,
+        41095,
+        67978,
+        12444,
+        63265,
+        3728,
+        2017,
+        6889,
+        62275,
+        368171,
+        5503,
+        1830,
+        2046,
+        6338,
+        1958
       ],
       "pushes": {
         "importance": {
-          "CRITICAL": 9,
-          "HIGH": 14,
+          "CRITICAL": 10,
+          "HIGH": 62,
           "LOW": 0,
           "MEDIUM": 0
         },
-        "total": 23
+        "total": 72
       },
       "queue_dropped_total": 0,
       "queue_high_water_mark": 15,
-      "received_events": 19606,
+      "received_events": 29624,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-11": {
+      "duplicates_blocked": 9412,
+      "gemini_failures": 7,
+      "keyword_filter_passed": 32,
+      "latency_ms": {
+        "p50": 5718,
+        "p95": 9606,
+        "sample_count": 4
+      },
+      "latency_samples_ms": [
+        1962,
+        2313,
+        9124,
+        9691
+      ],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 0,
+          "HIGH": 4,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 4
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 6,
+      "received_events": 9594,
       "telegram_delivery_failures": 0
     }
   },
