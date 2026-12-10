@@ -1,34 +1,5 @@
 {
   "days": {
-    "2026-11-05": {
-      "duplicates_blocked": 60661,
-      "gemini_failures": 110,
-      "keyword_filter_passed": 250,
-      "latency_ms": {
-        "p50": 36202,
-        "p95": 144708,
-        "sample_count": 4
-      },
-      "latency_samples_ms": [
-        2014,
-        157879,
-        2334,
-        70070
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 0,
-          "HIGH": 4,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 4
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 7,
-      "received_events": 62053,
-      "telegram_delivery_failures": 0
-    },
     "2026-11-06": {
       "duplicates_blocked": 62891,
       "gemini_failures": 34,
@@ -1126,6 +1097,54 @@
       "queue_dropped_total": 0,
       "queue_high_water_mark": 16,
       "received_events": 33914,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-10": {
+      "duplicates_blocked": 19140,
+      "gemini_failures": 14,
+      "keyword_filter_passed": 147,
+      "latency_ms": {
+        "p50": 2403,
+        "p95": 675885,
+        "sample_count": 23
+      },
+      "latency_samples_ms": [
+        28875,
+        373983,
+        487907,
+        696772,
+        769741,
+        3331,
+        19105,
+        4234,
+        2576,
+        9084,
+        2437,
+        2288,
+        2368,
+        2112,
+        2063,
+        2099,
+        1951,
+        1968,
+        2060,
+        2403,
+        2127,
+        2142,
+        2075
+      ],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 9,
+          "HIGH": 14,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 23
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 15,
+      "received_events": 19606,
       "telegram_delivery_failures": 0
     }
   },
