@@ -1,46 +1,5 @@
 {
   "days": {
-    "2026-11-13": {
-      "duplicates_blocked": 65041,
-      "gemini_failures": 77,
-      "keyword_filter_passed": 288,
-      "latency_ms": {
-        "p50": 9243,
-        "p95": 887976,
-        "sample_count": 16
-      },
-      "latency_samples_ms": [
-        2884484,
-        14020,
-        222474,
-        2226,
-        5499,
-        2648,
-        39923,
-        1797,
-        69812,
-        3324,
-        153058,
-        128324,
-        12987,
-        4351,
-        2219,
-        2874
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 0,
-          "HIGH": 16,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 16
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 6,
-      "received_events": 66503,
-      "telegram_delivery_failures": 0
-    },
     "2026-11-14": {
       "duplicates_blocked": 49002,
       "gemini_failures": 0,
@@ -1125,33 +1084,60 @@
       "telegram_delivery_failures": 0
     },
     "2026-12-17": {
-      "duplicates_blocked": 56480,
-      "gemini_failures": 21,
-      "keyword_filter_passed": 179,
+      "duplicates_blocked": 67451,
+      "gemini_failures": 42,
+      "keyword_filter_passed": 279,
       "latency_ms": {
-        "p50": 4378,
-        "p95": 6285,
-        "sample_count": 5
+        "p50": 5041,
+        "p95": 50740,
+        "sample_count": 8
       },
       "latency_samples_ms": [
         6430,
         2209,
         2243,
         4378,
-        5704
+        5704,
+        2275,
+        71374,
+        12419
       ],
       "pushes": {
         "importance": {
           "CRITICAL": 0,
-          "HIGH": 5,
+          "HIGH": 8,
           "LOW": 0,
           "MEDIUM": 0
         },
-        "total": 5
+        "total": 8
       },
       "queue_dropped_total": 0,
       "queue_high_water_mark": 9,
-      "received_events": 57672,
+      "received_events": 69073,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-18": {
+      "duplicates_blocked": 6753,
+      "gemini_failures": 15,
+      "keyword_filter_passed": 30,
+      "latency_ms": {
+        "p50": null,
+        "p95": null,
+        "sample_count": 0
+      },
+      "latency_samples_ms": [],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 0,
+          "HIGH": 0,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 0
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 2,
+      "received_events": 6867,
       "telegram_delivery_failures": 0
     }
   },
