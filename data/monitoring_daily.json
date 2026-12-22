@@ -1,36 +1,5 @@
 {
   "days": {
-    "2026-11-18": {
-      "duplicates_blocked": 42287,
-      "gemini_failures": 9,
-      "keyword_filter_passed": 139,
-      "latency_ms": {
-        "p50": 2424,
-        "p95": 229082,
-        "sample_count": 6
-      },
-      "latency_samples_ms": [
-        2599,
-        2059,
-        2167,
-        2248,
-        301859,
-        10749
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 0,
-          "HIGH": 6,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 6
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 10,
-      "received_events": 43137,
-      "telegram_delivery_failures": 0
-    },
     "2026-11-19": {
       "duplicates_blocked": 60434,
       "gemini_failures": 31,
@@ -1134,16 +1103,43 @@
       "telegram_delivery_failures": 0
     },
     "2026-12-22": {
-      "duplicates_blocked": 29432,
-      "gemini_failures": 11,
-      "keyword_filter_passed": 72,
+      "duplicates_blocked": 36970,
+      "gemini_failures": 13,
+      "keyword_filter_passed": 97,
       "latency_ms": {
-        "p50": 13655,
-        "p95": 13655,
+        "p50": 9566,
+        "p95": 13246,
+        "sample_count": 2
+      },
+      "latency_samples_ms": [
+        13655,
+        5476
+      ],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 0,
+          "HIGH": 2,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 2
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 7,
+      "received_events": 37610,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-23": {
+      "duplicates_blocked": 9994,
+      "gemini_failures": 8,
+      "keyword_filter_passed": 35,
+      "latency_ms": {
+        "p50": 11915,
+        "p95": 11915,
         "sample_count": 1
       },
       "latency_samples_ms": [
-        13655
+        11915
       ],
       "pushes": {
         "importance": {
@@ -1156,7 +1152,7 @@
       },
       "queue_dropped_total": 0,
       "queue_high_water_mark": 5,
-      "received_events": 29916,
+      "received_events": 10113,
       "telegram_delivery_failures": 0
     }
   },
