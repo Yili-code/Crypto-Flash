@@ -1125,9 +1125,9 @@
       "telegram_delivery_failures": 0
     },
     "2026-12-29": {
-      "duplicates_blocked": 16299,
-      "gemini_failures": 5,
-      "keyword_filter_passed": 37,
+      "duplicates_blocked": 34441,
+      "gemini_failures": 12,
+      "keyword_filter_passed": 86,
       "latency_ms": {
         "p50": 9988,
         "p95": 41980,
@@ -1149,7 +1149,7 @@
       },
       "queue_dropped_total": 0,
       "queue_high_water_mark": 9,
-      "received_events": 16479,
+      "received_events": 35027,
       "telegram_delivery_failures": 0
     }
   },
