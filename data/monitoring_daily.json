@@ -1,38 +1,5 @@
 {
   "days": {
-    "2026-11-26": {
-      "duplicates_blocked": 41435,
-      "gemini_failures": 38,
-      "keyword_filter_passed": 124,
-      "latency_ms": {
-        "p50": 40086,
-        "p95": 1383936,
-        "sample_count": 8
-      },
-      "latency_samples_ms": [
-        148515,
-        1215882,
-        1474427,
-        2595,
-        38524,
-        4800,
-        41648,
-        4542
-      ],
-      "pushes": {
-        "importance": {
-          "CRITICAL": 0,
-          "HIGH": 8,
-          "LOW": 0,
-          "MEDIUM": 0
-        },
-        "total": 8
-      },
-      "queue_dropped_total": 0,
-      "queue_high_water_mark": 10,
-      "received_events": 42085,
-      "telegram_delivery_failures": 0
-    },
     "2026-11-27": {
       "duplicates_blocked": 40694,
       "gemini_failures": 2,
@@ -1118,30 +1085,65 @@
       "telegram_delivery_failures": 0
     },
     "2026-12-30": {
-      "duplicates_blocked": 49352,
-      "gemini_failures": 20,
-      "keyword_filter_passed": 153,
+      "duplicates_blocked": 56392,
+      "gemini_failures": 22,
+      "keyword_filter_passed": 170,
       "latency_ms": {
-        "p50": 61644,
-        "p95": 115087,
-        "sample_count": 2
+        "p50": 9481,
+        "p95": 109871,
+        "sample_count": 3
       },
       "latency_samples_ms": [
         121025,
-        2263
+        2263,
+        9481
       ],
       "pushes": {
         "importance": {
           "CRITICAL": 0,
-          "HIGH": 2,
+          "HIGH": 3,
           "LOW": 0,
           "MEDIUM": 0
         },
-        "total": 2
+        "total": 3
       },
       "queue_dropped_total": 0,
       "queue_high_water_mark": 5,
-      "received_events": 50354,
+      "received_events": 57543,
+      "telegram_delivery_failures": 0
+    },
+    "2026-12-31": {
+      "duplicates_blocked": 10442,
+      "gemini_failures": 9,
+      "keyword_filter_passed": 46,
+      "latency_ms": {
+        "p50": 7139,
+        "p95": 172102,
+        "sample_count": 9
+      },
+      "latency_samples_ms": [
+        2225,
+        4452,
+        7139,
+        20304,
+        40421,
+        59270,
+        3773,
+        247324,
+        1980
+      ],
+      "pushes": {
+        "importance": {
+          "CRITICAL": 0,
+          "HIGH": 9,
+          "LOW": 0,
+          "MEDIUM": 0
+        },
+        "total": 9
+      },
+      "queue_dropped_total": 0,
+      "queue_high_water_mark": 1,
+      "received_events": 10583,
       "telegram_delivery_failures": 0
     }
   },
