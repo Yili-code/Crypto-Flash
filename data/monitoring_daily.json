@@ -1118,27 +1118,30 @@
       "telegram_delivery_failures": 0
     },
     "2026-12-30": {
-      "duplicates_blocked": 31392,
-      "gemini_failures": 10,
-      "keyword_filter_passed": 77,
+      "duplicates_blocked": 49352,
+      "gemini_failures": 20,
+      "keyword_filter_passed": 153,
       "latency_ms": {
-        "p50": null,
-        "p95": null,
-        "sample_count": 0
+        "p50": 61644,
+        "p95": 115087,
+        "sample_count": 2
       },
-      "latency_samples_ms": [],
+      "latency_samples_ms": [
+        121025,
+        2263
+      ],
       "pushes": {
         "importance": {
           "CRITICAL": 0,
-          "HIGH": 0,
+          "HIGH": 2,
           "LOW": 0,
           "MEDIUM": 0
         },
-        "total": 0
+        "total": 2
       },
       "queue_dropped_total": 0,
-      "queue_high_water_mark": 2,
-      "received_events": 31901,
+      "queue_high_water_mark": 5,
+      "received_events": 50354,
       "telegram_delivery_failures": 0
     }
   },
