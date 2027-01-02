@@ -1132,13 +1132,13 @@
       "telegram_delivery_failures": 0
     },
     "2027-01-02": {
-      "duplicates_blocked": 29827,
-      "gemini_failures": 0,
-      "keyword_filter_passed": 52,
+      "duplicates_blocked": 46953,
+      "gemini_failures": 5,
+      "keyword_filter_passed": 63,
       "latency_ms": {
-        "p50": 2316,
-        "p95": 4828,
-        "sample_count": 16
+        "p50": 2368,
+        "p95": 5145,
+        "sample_count": 21
       },
       "latency_samples_ms": [
         2264,
@@ -1156,20 +1156,25 @@
         2181,
         1997,
         3147,
-        4723
+        4723,
+        1948,
+        4132,
+        198364,
+        2338,
+        2411
       ],
       "pushes": {
         "importance": {
-          "CRITICAL": 1,
-          "HIGH": 15,
+          "CRITICAL": 2,
+          "HIGH": 19,
           "LOW": 0,
           "MEDIUM": 0
         },
-        "total": 16
+        "total": 21
       },
       "queue_dropped_total": 0,
       "queue_high_water_mark": 1,
-      "received_events": 30212,
+      "received_events": 47586,
       "telegram_delivery_failures": 0
     }
   },
